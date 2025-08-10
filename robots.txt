@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+Disallow: /scripts/
+Disallow: /styles/
+Crawl-delay: 2
+
+# Bloquear bots maliciosos conocidos
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Permitir bots legítimos
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap (si decides agregar uno después)
+# Sitemap: https://tu-dominio.com/sitemap.xml
