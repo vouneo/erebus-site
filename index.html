@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>◆ Erebus Dream Realm ◆</title>
-    <link rel="icon" type="image/x-icon" href="/assets/img/favicona.ico">
     <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="assets/img/favicona.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=Nosifer&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -28,11 +28,17 @@
             <span class="logo-text">◆ EREBUS DREAM REALM ◆</span>
             <div class="logo-subtitle">~ welcome to the abyss ~</div>
         </div>
-        <nav class="nav">
-            <a href="#" class="nav-link active">home</a>
-            <a href="#" class="nav-link">blog</a>
-            <a href="#" class="nav-link">links</a>
-        </nav>
+        <div class="header-controls">
+            <nav class="nav">
+                <a href="#" class="nav-link active">home</a>
+                <a href="#" class="nav-link">blog</a>
+                <a href="#" class="nav-link">about</a>
+            </nav>
+            <button class="header-theme-btn" onclick="toggleTheme()" title="Toggle Theme">
+                <span class="theme-icon">🌙</span>
+                <span class="theme-text">theme</span>
+            </button>
+        </div>
     </header>
 
     <!-- Main container -->
@@ -49,8 +55,7 @@
                     </div>
                     <div class="update-info">
                         <div class="status">⚡ devastated</div>
-                        <div class="temp">❄️ -3°C</div>
-                        <button class="theme-btn" onclick="toggleTheme()">change theme</button>
+                        <div class="temp">❄️ -13°C</div>
                     </div>
                 </div>
             </div>
@@ -75,8 +80,8 @@
                 </div>
                 <div class="widget-content">
                     <div class="song-info">
-                        <div class="song-title">Funeral Fog</div>
-                        <div class="artist">Mayhem</div>
+                        <div class="song-title">Moon in the Scorpio</div>
+                        <div class="artist">Limbonic Art</div>
                         <div class="equalizer">
                             <div class="eq-bar"></div>
                             <div class="eq-bar"></div>
@@ -208,7 +213,7 @@
             <div class="footer-line"></div>
             <div class="footer-text">
                 <span class="footer-main">Design, Code & Human Contempt by vouneo</span>
-                <span class="footer-copyright">© 2025 - 'til death. All rights reserved.</span>
+                <span class="footer-copyright">© 2025 - 'til death - Erebus Dream Realm. All rights reserved.</span>
             </div>
             <div class="footer-logos">
                 <div class="logo-item">💀</div>
@@ -218,8 +223,6 @@
             </div>
         </div>
     </footer>
-
-    <script src="scripts/security.js"></script>
 
     <script src="scripts/theme-switcher.js"></script>
 </body>
